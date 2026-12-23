@@ -1,0 +1,3 @@
+Artificial intelligence includes machine learning.
+Computers use data to learn patterns and improve performance.
+Machine learning is an important technology.
